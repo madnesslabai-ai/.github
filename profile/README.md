@@ -4,11 +4,11 @@ We build practical AI tools for indie hackers and solo founders.
 
 ## Projects
 
-### [vLaunch](https://github.com/madnesslabai-ai/vlaunch)
+### [vLaunch](https://github.com/madnesslab-ai/vlaunch)
 
-[![CI](https://github.com/madnesslabai-ai/vlaunch/actions/workflows/ci.yml/badge.svg)](https://github.com/madnesslabai-ai/vlaunch/actions/workflows/ci.yml)
+[![CI](https://github.com/madnesslab-ai/vlaunch/actions/workflows/ci.yml/badge.svg)](https://github.com/madnesslab-ai/vlaunch/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![GitHub release](https://img.shields.io/github/v/release/madnesslabai-ai/vlaunch)](https://github.com/madnesslabai-ai/vlaunch/releases)
+[![GitHub release](https://img.shields.io/github/v/release/madnesslab-ai/vlaunch)](https://github.com/madnesslab-ai/vlaunch/releases)
 
 Agent-first CLI for generating, reviewing, and refining launch assets with deterministic and AI-enhanced workflows.
 
@@ -23,4 +23,4 @@ Agent-first CLI for generating, reviewing, and refining launch assets with deter
 npx vlaunch run --url "https://yourproject.com" --description "A tool that does X" --audience "indie hackers"
 ```
 
-[Get started &rarr;](https://github.com/madnesslabai-ai/vlaunch)
+[Get started &rarr;](https://github.com/madnesslab-ai/vlaunch)
