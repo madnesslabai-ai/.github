@@ -24,3 +24,8 @@ npx vlaunch run --url "https://yourproject.com" --description "A tool that does 
 ```
 
 [Get started &rarr;](https://github.com/madnesslab-ai/vlaunch)
+
+---
+
+[![Medium](https://img.shields.io/badge/Medium-@madnesslab.ai-black?logo=medium)](https://medium.com/@madnesslab.ai)
+[![GitHub](https://img.shields.io/badge/GitHub-madnesslab--ai-181717?logo=github)](https://github.com/madnesslab-ai)
